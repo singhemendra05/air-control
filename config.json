@@ -1,0 +1,23 @@
+{
+  "camera_index": 0,
+  "frame_width": 640,
+  "frame_height": 480,
+  "target_fps": 20,
+  "min_detection_confidence": 0.6,
+  "shape_confirm_frames": 3,
+  "thumb_out": 0.6,
+  "thumb_tucked": 0.45,
+  "sign_hold_seconds": 0.5,
+  "fist_hold_seconds": 0.8,
+  "toggle_hold_seconds": 1.0,
+  "toggle_cooldown_seconds": 1.5,
+  "rearm_seconds": 0.3,
+  "action_cooldown_seconds": 0.6,
+  "volume_first_delay": 0.3,
+  "volume_repeat_seconds": 0.25,
+  "swipe_distance": 0.20,
+  "swipe_window_seconds": 0.4,
+  "direction_ratio": 1.5,
+  "return_block_seconds": 1.2,
+  "show_preview": true
+}
